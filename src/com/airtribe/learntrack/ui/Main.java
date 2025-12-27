@@ -14,11 +14,14 @@ import java.util.Scanner;
 
 public class Main {
 
+
+
     private static StudentService studentService = new StudentService();
     private static CourseService courseService = new CourseService();
     private static EnrollmentService enrollmentService = new EnrollmentService();
 
     public static void main(String[] args) {
+
 
         Scanner sc = new Scanner(System.in);
         boolean running = true;
@@ -193,6 +196,7 @@ public class Main {
                             + " | CourseId: " + e.getCourseId()
                             + " | Status: " + e.getStatus()
             );
+            System.out.println();
         }
     }
 }
